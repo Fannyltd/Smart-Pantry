@@ -41,7 +41,7 @@ Au premier lancement, la base SQLite `data/smart_pantry.db` est créée. Les cat
 ## Tests
 
 ```bash
-pytest                 # 107 tests unitaires et d'intégration, sans réseau
+pytest                 # 104 tests unitaires et d'intégration, sans réseau
 ```
 
 Voir `docs/test_plan.md` pour la correspondance avec les scénarios T01 à T10.
