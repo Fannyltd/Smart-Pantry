@@ -1,6 +1,6 @@
 # 🥫 Smart Pantry
 
-Application de gestion intelligente des stocks alimentaires domestiques : suivi des
+Une pplication de gestion intelligente des stocks alimentaires domestiques : suivi des
 lots et des dates de péremption, recettes recommandées selon le stock (TheMealDB),
 liste de courses et statistiques de gaspillage.
 
