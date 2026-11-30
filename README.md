@@ -1,6 +1,6 @@
 # 🥫 Smart Pantry
 
-Application de gestion intelligente des stocks alimentaires domestiques : suivi des
+Une application de gestion intelligente des stocks alimentaires domestiques : suivi des
 lots et des dates de péremption, recettes recommandées selon le stock (TheMealDB),
 liste de courses et statistiques de gaspillage.
 
@@ -41,7 +41,7 @@ Au premier lancement, la base SQLite `data/smart_pantry.db` est créée. Les cat
 ## Tests
 
 ```bash
-pytest                 # 107 tests unitaires et d'intégration, sans réseau
+pytest                 # 104 tests unitaires et d'intégration, sans réseau
 ```
 
 Voir `docs/test_plan.md` pour la correspondance avec les scénarios T01 à T10.
